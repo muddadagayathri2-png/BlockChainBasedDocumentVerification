@@ -1,0 +1,121 @@
+---
+
+# ✅ DOCVERIFY — PRIORITY TO-DO LIST (FINAL)
+
+---
+
+## 🔴 **P0 — BLOCKERS (Must be fixed before any demo / review)**
+
+* Fix **navbar not working** on landing page
+* Suspended accounts **must not be able to log in**
+* “My Documents” must be **empty for new accounts**
+* Fix **uploaded document preview** (not just editor-created docs)
+* Fix **admin panel → manage documents preview**
+* Fix **top search bar** (user + admin panel)
+* Fix **WYSIWYG editor real-time updates**
+
+  * Right sidebar changes not reflecting
+  * Undo / Redo buttons not working
+* Allow **changing template after selection**
+* Fix **issue document flow inconsistency**
+
+  * Admin issue flow must match user flow
+* Fix **avatar dropdown z-index**
+
+  * Must be topmost (not hidden by refresh / buttons)
+* Fix **notification popup z-index**
+
+  * Must be topmost, modal-style
+
+---
+
+## 🟠 **P1 — CORE FUNCTIONALITY (Strongly affects usability & evaluation)**
+
+* Add **Revoke & Reissue actions** for documents
+
+  * In both user and admin panels
+* Show **verification count per document** in “My Documents”
+* Add **working notification system**
+
+  * Popup modal
+  * Clear notifications button
+* Make **System Settings** functional (admin panel)
+
+  * Enable/disable registrations
+  * Toggle verification
+* Lock `admin@gmail.com` role
+
+  * Show “Role locked”
+  * Disable role editing
+* Add **Verifier Panel switch** in:
+
+  * User avatar dropdown
+  * Admin avatar dropdown
+* Remove **User Panel option** from admin dropdown
+* Fix / remove **Issuance & Verification Trends** (currently broken)
+* Remove **Performance analytics** from admin panel
+
+---
+
+## 🟡 **P2 — UX / PRODUCT POLISH (High value, not blocking)**
+
+* Apply **galaxy background** to:
+
+  * User panel
+  * Admin panel
+  * Verifier panel
+* Make galaxy background **respond to cursor movement**
+* Convert **Login / Register / Forgot Password**
+
+  * Into modal windows
+  * Add close (❌) button top-right
+* Remove **Profile & Appearance** from settings
+* Remove **Weekly reports & marketing emails** from notifications
+* Add **simple user dashboard analytics**
+
+  * Documents created
+  * Documents verified
+  * Verification count
+  * Recent activity
+
+---
+
+## 🟢 **P3 — STRUCTURE & CLEANUP (Important but safe to do later)**
+
+* Enforce **template limits only**:
+
+  * 5 Certificates
+  * 5 Student IDs
+  * 5 Bills / Invoices
+  * 5 Access Passes
+* Remove all extra certificate-only templates
+* Ensure **role system includes exactly**:
+
+  * User
+  * University
+  * Company
+  * Verifier
+  * Admin
+
+---
+
+## 🔵 **FINAL FEATURE SET (LOCKED — DO NOT CHANGE)**
+
+* AI-based forgery detection (reject < 40%)
+* AI-powered field extraction (OCR + layout)
+* WYSIWYG editor (Fabric.js, real-time)
+* Blockchain-backed document hashing
+* Certificate lineage & revocation
+* QR-code based verification
+* Tamper detection & integrity alerts
+* Smart blockchain storage (hash on-chain only)
+* Owner-controlled access (ABAC with approval workflow)
+* Secure audit logs
+* Legal & compliance mapping
+* User-controlled document management
+
+  * Delete
+  * Export
+  * History
+
+---
